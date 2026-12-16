@@ -1606,7 +1606,7 @@ const [categories, setCategories] = useState(DEFAULT_CATEGORIES);
         {/* [추가] 재고표 사이트 링크 */}
         <div className="p-3 border-t border-slate-800 space-y-1">
             <a 
-                href="https://louders-erp.vercel.app/" 
+                href="inventorysoftware.cs-wind.workers.dev/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded-lg text-slate-400 hover:bg-slate-800 hover:text-slate-200 transition-all"
